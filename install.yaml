@@ -3,6 +3,7 @@ name: basin
 project_files:
   - config.basin.yaml
   - web-build/Dockerfile.basin
+  - commands/web/basin
   - commands/host/basin-host-commands
   - commands/basin/README.md
 global_files:

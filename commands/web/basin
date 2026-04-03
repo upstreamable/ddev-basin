@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+
+#ddev-generated
+## Description: Run the basin CLI inside the container
+## Usage: basin
+## Example: "ddev basin add-on:sync"
+
+basin $@
