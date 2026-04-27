@@ -9,9 +9,7 @@
 # Exit on error or pipefail
 set -eo pipefail
 
-# TODO: Use releases when available
-#ddev add-on get "https://github.com/upstreamable/ddev-basin/tarball/main"
-ddev add-on get ~/Projects/ddev-basin
+ddev add-on get upstreamable/ddev-basin
 
 # Avoid tracking the whole ddev folder. The ddev-basin add-on hooks take care
 # of installing add-ons.
@@ -40,5 +38,5 @@ ddev drush php:eval "\Drupal\config_split\Entity\ConfigSplitEntity::create(['id'
 # Enable split
 ddev config --web-environment-add="DRUPAL_ENABLED_SPLITS=development"
 # Make the new environment variable available
-ddev start
+ddev start --no-cache
 ddev drush -y config:export
