@@ -2,7 +2,9 @@
 
 USER $username
 
-RUN composer global require --no-cache upstreamable/ddev-basin && ln -s ~/.composer/vendor/bin/basin.php ~/bin/basin
+RUN composer global require --no-cache upstreamable/ddev-basin && \
+  mkdir ~/bin && \
+  ln -s ~/.composer/vendor/bin/basin.php ~/bin/basin
 
 # Switch back to root for other dockerfiles
 USER root
